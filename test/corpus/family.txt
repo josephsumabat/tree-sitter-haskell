@@ -452,6 +452,43 @@ type family A a = (r :: A) | r -> a where
           (variable))))))
 
 ================================================================================
+family: kind signature with injectivity only
+================================================================================
+module A where
+
+type family F (a :: K) :: (r :: Type) | a -> r where
+  F a = Int
+
+--------------------------------------------------------------------------------
+
+(haskell
+  (header
+    (module
+      (module_id)))
+  (declarations
+    (type_family
+      (name)
+      (type_params
+        (parens
+          (annotated
+            (variable)
+            (name))))
+      (kind
+        (parens
+          (annotated
+            (variable)
+            (constructor))))
+      (type_family_injectivity
+        (variable)
+        (variable))
+      (equations
+        (equation
+          (name)
+          (type_patterns
+            (variable))
+          (constructor))))))
+
+================================================================================
 family: infix basic
 ================================================================================
 

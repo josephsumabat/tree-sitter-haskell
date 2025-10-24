@@ -1921,27 +1921,6 @@
         }
       ]
     },
-    "_tyfam_inj": {
-      "type": "SEQ",
-      "members": [
-        {
-          "type": "SYMBOL",
-          "name": "type_family_result"
-        },
-        {
-          "type": "CHOICE",
-          "members": [
-            {
-              "type": "SYMBOL",
-              "name": "type_family_injectivity"
-            },
-            {
-              "type": "BLANK"
-            }
-          ]
-        }
-      ]
-    },
     "_tyfam": {
       "type": "SEQ",
       "members": [
@@ -1953,17 +1932,32 @@
           "type": "CHOICE",
           "members": [
             {
-              "type": "CHOICE",
-              "members": [
-                {
-                  "type": "SYMBOL",
-                  "name": "_kind_annotation"
-                },
-                {
-                  "type": "SYMBOL",
-                  "name": "_tyfam_inj"
-                }
-              ]
+              "type": "SYMBOL",
+              "name": "_kind_annotation"
+            },
+            {
+              "type": "BLANK"
+            }
+          ]
+        },
+        {
+          "type": "CHOICE",
+          "members": [
+            {
+              "type": "SYMBOL",
+              "name": "type_family_result"
+            },
+            {
+              "type": "BLANK"
+            }
+          ]
+        },
+        {
+          "type": "CHOICE",
+          "members": [
+            {
+              "type": "SYMBOL",
+              "name": "type_family_injectivity"
             },
             {
               "type": "BLANK"
